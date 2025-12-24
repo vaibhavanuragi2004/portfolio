@@ -54,6 +54,9 @@ export default function Navbar() {
             <a href="https://leetcode.com/u/Vaibhav_Anuragi/" target="_blank" rel="noreferrer">
               <Code className="w-5 h-5 text-muted-foreground hover:text-foreground transition-colors" />
             </a>
+            <a href="mailto:vaibhavanuragi02@gmail.com">
+              <Mail className="w-5 h-5 text-muted-foreground hover:text-foreground transition-colors" />
+            </a>
           </div>
         </div>
 
