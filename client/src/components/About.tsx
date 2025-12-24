@@ -4,7 +4,7 @@ import { Brain, Code, Cpu, Database } from "lucide-react";
 
 export default function About() {
   return (
-    <section id="about" className="py-24 bg-muted/30">
+    <section id="about" className="py-24">
       <div className="container mx-auto px-6">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -35,7 +35,7 @@ export default function About() {
                 { icon: Cpu, label: "Robotics", desc: "Sensors, Control" },
                 { icon: Database, label: "Backend", desc: "SQL, API Design" },
               ].map((item, index) => (
-                <Card key={index} className="bg-card/50 border-border/50 hover:border-primary/50 transition-colors">
+                <Card key={index} className="bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary/50 transition-colors">
                   <CardContent className="flex flex-col items-center justify-center p-6 text-center">
                     <item.icon className="w-8 h-8 text-primary mb-3" />
                     <h3 className="font-bold text-foreground">{item.label}</h3>

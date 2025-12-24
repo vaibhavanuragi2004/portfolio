@@ -4,7 +4,7 @@ import { Card, CardContent } from "@/components/ui/card";
 
 export default function Achievements() {
   return (
-    <section className="py-24 bg-muted/20">
+    <section className="py-24">
       <div className="container mx-auto px-6">
         <motion.h2
           initial={{ opacity: 0, y: 20 }}
@@ -21,7 +21,7 @@ export default function Achievements() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
           >
-            <Card className="bg-card border-border hover:border-primary/50 transition-colors h-full">
+            <Card className="bg-card/40 backdrop-blur-sm border-border hover:border-primary/50 transition-colors h-full">
               <CardContent className="flex items-start gap-4 p-6">
                 <div className="p-3 bg-primary/10 rounded-full">
                   <Award className="w-8 h-8 text-primary" />
@@ -42,7 +42,7 @@ export default function Achievements() {
             viewport={{ once: true }}
             transition={{ delay: 0.2 }}
           >
-            <Card className="bg-card border-border hover:border-primary/50 transition-colors h-full">
+            <Card className="bg-card/40 backdrop-blur-sm border-border hover:border-primary/50 transition-colors h-full">
               <CardContent className="flex items-start gap-4 p-6">
                 <div className="p-3 bg-primary/10 rounded-full">
                   <Trophy className="w-8 h-8 text-primary" />

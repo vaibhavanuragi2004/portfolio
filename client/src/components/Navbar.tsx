@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link } from "wouter";
-import { Menu, X, Github, Linkedin, Mail } from "lucide-react";
+import { Menu, X, Github, Linkedin, Mail, Code } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Button } from "@/components/ui/button";
 
@@ -48,8 +48,11 @@ export default function Navbar() {
             <a href="https://github.com" target="_blank" rel="noreferrer">
               <Github className="w-5 h-5 text-muted-foreground hover:text-foreground transition-colors" />
             </a>
-            <a href="https://linkedin.com" target="_blank" rel="noreferrer">
+            <a href="https://www.linkedin.com/in/vaibhav-anuragi-793b57216/" target="_blank" rel="noreferrer">
               <Linkedin className="w-5 h-5 text-muted-foreground hover:text-foreground transition-colors" />
+            </a>
+            <a href="https://leetcode.com/u/Vaibhav_Anuragi/" target="_blank" rel="noreferrer">
+              <Code className="w-5 h-5 text-muted-foreground hover:text-foreground transition-colors" />
             </a>
           </div>
         </div>
@@ -88,7 +91,10 @@ export default function Navbar() {
                   <a href="https://github.com" target="_blank" rel="noreferrer"><Github className="w-5 h-5" /></a>
                 </Button>
                 <Button variant="outline" size="icon" asChild>
-                  <a href="https://linkedin.com" target="_blank" rel="noreferrer"><Linkedin className="w-5 h-5" /></a>
+                  <a href="https://www.linkedin.com/in/vaibhav-anuragi-793b57216/" target="_blank" rel="noreferrer"><Linkedin className="w-5 h-5" /></a>
+                </Button>
+                <Button variant="outline" size="icon" asChild>
+                  <a href="https://leetcode.com/u/Vaibhav_Anuragi/" target="_blank" rel="noreferrer"><Code className="w-5 h-5" /></a>
                 </Button>
                  <Button variant="outline" size="icon" asChild>
                   <a href="mailto:vaibhavanuragi02@gmail.com"><Mail className="w-5 h-5" /></a>

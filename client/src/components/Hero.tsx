@@ -1,20 +1,11 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { ArrowDown, Terminal } from "lucide-react";
-import heroBg from "@assets/generated_images/abstract_dark_neural_network_background.png";
 
 export default function Hero() {
   return (
     <section className="relative h-screen w-full flex items-center justify-center overflow-hidden">
-      {/* Background Image with Overlay */}
-      <div 
-        className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: `url(${heroBg})` }}
-      />
-      <div className="absolute inset-0 z-0 bg-background/80 backdrop-blur-[2px]" />
-      
-      {/* Grid Overlay for Tech feel */}
-      <div className="absolute inset-0 z-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20" />
+      {/* Background is now handled globally in Home.tsx */}
       
       <div className="container relative z-10 px-6 flex flex-col items-center text-center">
         <motion.div

@@ -1,10 +1,10 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
-import { Mail, Linkedin, Github, FileText } from "lucide-react";
+import { Mail, Linkedin, Github, FileText, Code } from "lucide-react";
 
 export default function Contact() {
   return (
-    <section id="contact" className="py-24 bg-muted/20 border-t border-border">
+    <section id="contact" className="py-24 border-t border-border/10 bg-black/20 backdrop-blur-sm">
       <div className="container mx-auto px-6 text-center">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -25,13 +25,18 @@ export default function Contact() {
               </a>
             </Button>
             <Button size="lg" variant="outline" className="gap-2" asChild>
-              <a href="#" target="_blank">
+              <a href="https://www.linkedin.com/in/vaibhav-anuragi-793b57216/" target="_blank">
                 <Linkedin className="w-4 h-4" /> LinkedIn
               </a>
             </Button>
             <Button size="lg" variant="outline" className="gap-2" asChild>
               <a href="#" target="_blank">
                 <Github className="w-4 h-4" /> GitHub
+              </a>
+            </Button>
+            <Button size="lg" variant="outline" className="gap-2" asChild>
+              <a href="https://leetcode.com/u/Vaibhav_Anuragi/" target="_blank">
+                <Code className="w-4 h-4" /> LeetCode
               </a>
             </Button>
             <Button size="lg" variant="secondary" className="gap-2" asChild>

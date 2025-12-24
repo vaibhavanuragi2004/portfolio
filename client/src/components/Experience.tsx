@@ -59,13 +59,13 @@ export default function Experience() {
               <div className="hidden md:block absolute left-[-29px] top-0 bottom-0 w-px bg-border" />
               <div className="hidden md:block absolute left-[-35px] top-1 w-3 h-3 rounded-full bg-primary border-4 border-background" />
 
-              <div className="bg-card/50 backdrop-blur-sm border border-border/50 rounded-xl p-6 hover:border-primary/30 transition-colors">
+              <div className="bg-card/30 backdrop-blur-sm border border-border/50 rounded-xl p-6 hover:border-primary/30 transition-colors">
                 <div className="flex flex-col md:flex-row md:items-start justify-between mb-4 gap-2">
                   <div>
                     <h3 className="text-xl font-bold text-foreground">{exp.role}</h3>
                     <p className="text-primary font-medium">{exp.company}</p>
                   </div>
-                  <div className="flex items-center gap-2 text-sm text-muted-foreground bg-muted/50 px-3 py-1 rounded-full w-fit">
+                  <div className="flex items-center gap-2 text-sm text-muted-foreground bg-white/5 px-3 py-1 rounded-full w-fit">
                     <Calendar className="w-4 h-4" />
                     {exp.period}
                   </div>
